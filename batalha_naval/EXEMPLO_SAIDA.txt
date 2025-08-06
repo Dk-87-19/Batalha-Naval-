@@ -1,0 +1,111 @@
+=== JOGO DE BATALHA NAVAL - NIVEL MESTRE ===
+Tabuleiro: 10x10 | Tamanho dos navios: 3
+Habilidades: Cone, Cruz e Octaedro (5x5)
+
+Inicializando tabuleiro com agua...
+=== POSICIONAMENTO DOS NAVIOS ===
+Posicionando navio 1 horizontalmente na linha 2, coluna 1
+Navio 1 posicionado com sucesso!
+Posicionando navio 2 verticalmente na linha 1, coluna 7
+Navio 2 posicionado com sucesso!
+Posicionando navio 3 na diagonal principal (crescente) na linha 0, coluna 0
+Navio 3 posicionado com sucesso!
+Posicionando navio 4 na diagonal secundaria (decrescente) na linha 0, coluna 9
+Navio 4 posicionado com sucesso!
+
+=== CRIACAO DAS HABILIDADES ===
+Criando habilidade CONE...
+Criando habilidade CRUZ...
+Criando habilidade OCTAEDRO...
+
+=== MATRIZ DE HABILIDADE: CONE ===
+1 1 1 1 1 
+0 1 1 1 0 
+0 0 1 0 0 
+0 0 0 0 0 
+0 0 0 0 0 
+
+=== MATRIZ DE HABILIDADE: CRUZ ===
+0 0 1 0 0 
+0 0 1 0 0 
+1 1 1 1 1 
+0 0 1 0 0 
+0 0 1 0 0 
+
+=== MATRIZ DE HABILIDADE: OCTAEDRO ===
+0 0 1 0 0 
+0 1 1 1 0 
+1 1 1 1 1 
+0 1 1 1 0 
+0 0 1 0 0 
+
+=== APLICACAO DAS HABILIDADES ===
+Aplicando habilidade CONE na linha 4, coluna 2...
+Aplicando habilidade CRUZ na linha 5, coluna 5...
+Aplicando habilidade OCTAEDRO na linha 3, coluna 7...
+
+=== RESULTADO FINAL ===
+Todos os 4 navios foram posicionados com sucesso!
+- Navio 1: Horizontal
+- Navio 2: Vertical
+- Navio 3: Diagonal principal (crescente)
+- Navio 4: Diagonal secundaria (decrescente)
+
+Todas as 3 habilidades foram aplicadas!
+- CONE: linha 4, coluna 2
+- CRUZ: linha 5, coluna 5
+- OCTAEDRO: linha 3, coluna 7
+
+=== TABULEIRO DE BATALHA NAVAL - NIVEL MESTRE ===
+Legenda: 0 = Agua, 3 = Navio, 5 = Area de Habilidade
+
+     0  1  2  3  4  5  6  7  8  9 
+   +------------------------------+
+ 0 | 3  0  0  0  0  0  0  0  0  3 |
+ 1 | 0  3  0  0  0  0  0  3  0  0 |
+ 2 | 0  3  3  3  0  0  0  3  0  0 |
+ 3 | 0  0  0  0  0  0  0  5  0  0 |
+ 4 | 0  0  5  5  5  0  0  0  0  0 |
+ 5 | 0  0  0  0  0  5  5  5  0  0 |
+ 6 | 0  0  0  0  0  0  5  0  0  0 |
+ 7 | 0  0  0  0  0  0  0  0  0  0 |
+ 8 | 0  0  0  0  0  0  0  0  0  0 |
+ 9 | 0  0  0  0  0  0  0  0  0  0 |
+   +------------------------------+
+
+Programa concluido com sucesso!
+
+==========================================
+EXPLICAÇÃO DOS ELEMENTOS NO TABULEIRO:
+
+NAVIOS:
+- Navio 1 (Horizontal): Linha 2, colunas 1-3
+  Posições: [2][1], [2][2], [2][3]
+
+- Navio 2 (Vertical): Coluna 7, linhas 1-3  
+  Posições: [1][7], [2][7], [3][7]
+
+- Navio 3 (Diagonal Principal): Diagonal crescente a partir de [0][0]
+  Posições: [0][0], [1][1], [2][2]
+
+- Navio 4 (Diagonal Secundária): Diagonal decrescente a partir de [0][9]
+  Posições: [0][9], [1][8], [2][7]
+
+HABILIDADES:
+- CONE: Origem na linha 4, coluna 2
+  Área afetada: Forma triangular apontando para baixo
+
+- CRUZ: Origem na linha 5, coluna 5
+  Área afetada: Forma de cruz com centro no ponto de origem
+
+- OCTAEDRO: Origem na linha 3, coluna 7
+  Área afetada: Forma de losango (vista frontal)
+
+LEGENDA:
+- 0 = Água (não afetada)
+- 3 = Navio
+- 5 = Área afetada por habilidade
+
+NOTA: As áreas de habilidade podem se sobrepor aos navios,
+mas neste exemplo elas foram posicionadas estrategicamente
+para demonstrar os diferentes padrões de área de efeito. 
